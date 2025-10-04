@@ -1,0 +1,50 @@
+.box{
+    background-color: rgb(57, 57, 255);
+}
+.bg-box{
+    background: rgb(112, 112, 255);
+}
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.option {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  background: #e0e0e0;
+  cursor: pointer;
+  width: 200px;
+}
+
+.option.correct {
+  background: #4CAF50;
+  color: white;
+}
+
+.option.incorrect {
+  background: #F44336;
+  color: white;
+}
+
+.option.disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+ 
